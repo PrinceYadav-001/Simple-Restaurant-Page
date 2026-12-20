@@ -1,0 +1,3 @@
+function createAboutPage(){}
+
+export {createAboutPage};
