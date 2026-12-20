@@ -99,6 +99,8 @@ div#content {
     color: #cf7c01;
 }
 
+
+
 /* menu page styles */
 .menu-title {
     font-family: theza-rolan;
@@ -141,6 +143,7 @@ div#content {
     justify-content: center;
     align-items: flex-end;
     padding-bottom: 20px;
+    font-size:1.2rem;
     font-weight: 700;
 
     background: linear-gradient(
@@ -153,7 +156,7 @@ div#content {
     color: white;
     opacity: 0;
 
-    transition: opacity 0.15s;
+    transition: opacity 0.3s;
 }
 
 .food-overlay:hover {

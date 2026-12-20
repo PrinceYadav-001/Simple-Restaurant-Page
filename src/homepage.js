@@ -1,4 +1,4 @@
-import imgPath from "./images/chicken.png"
+import imgPath from "./images/chicken.png";
 
 function addBackImg() {
     document.body.style.backgroundImage = `url('${imgPath}')`;
