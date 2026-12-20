@@ -1,4 +1,99 @@
+@font-face {
+    font-family: hot-restaurant;
+    src: url("./fonts/HotRestaurant.woff2");
+}
+
+@font-face {
+    font-family: theza-rolan;
+    src: url("./fonts/ThezaRolan.woff2");
+}
+
+:root {
+    font-size:16px;
+}
+
 body {
-    background-color: rebeccapurple;
+    background-color: black;
+    background-image: url("./images/chicken.png");
+    background-position: 95% 10%;
+    background-size: 600px;
+    background-repeat: no-repeat;
     color : white;
+    margin: 0px;
+    height: 100vh;
+    overflow: hidden;
+}
+
+nav ul {
+    background-color: hsl(0, 0%, 25%);
+    display: flex;
+    justify-content: flex-start;
+    list-style: none;
+    padding: 0px;
+    margin: 0px;
+    color: white;
+}
+
+nav li{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+nav button:hover {
+    background-color: hsl(0, 0%, 10%);
+}
+
+nav button {
+    flex: 1;
+    background-color: inherit;
+    color:inherit;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+
+    height:50px;
+
+}
+
+.logo {
+    font-family: hot-restaurant, sans-serif;
+    font-size: 1.9rem;
+    align-items: center;
+    margin-right: 30px;
+}
+
+
+/* div#content */
+div#content > h1 {
+    text-align: center;
+    font-family:theza-rolan, Arial;
+    font-size:3rem;
+}
+
+div#content {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.text-content {
+    flex: 1;
+    padding-left: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.slogan {
+    font-size:3rem;
+    font-family:theza-rolan;
+    color: #cf7c01;
+}
+
+.period {
+    color: #f7ca9a;
 }
